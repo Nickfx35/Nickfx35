@@ -333,7 +333,7 @@ footer .line-footer p a {
         flex-direction: column;
     }
 
-    .topo-do-site .flex{
+    .topo-do-site .flex {
         flex-direction: column-reverse;
     }
 
@@ -343,7 +343,8 @@ footer .line-footer p a {
     }
 
     /* CABEÇALHO */
-    .menu-desktop, .btn-contato {
+    .menu-desktop,
+    .btn-contato {
         display: none;
     }
 
@@ -371,4 +372,49 @@ footer .line-footer p a {
     section.especialidades {
         padding: 40px 8%;
     }
+
+    /*SOBRE*/
+    section.sobre {
+        padding: 80px 8%;
+    }
+
+    .sobre .txt-sobre h2 {
+        font-size: 32px;
+        line-height: 35px;
+        text-align: center;
+    }
+
+    .btn-social {
+        text-align: center;
+    }
+
+    .img-sobre img {
+        width: 100%;
+    }
+
+    /*PORTFÓLIO*/
+
+    section.portfolio {
+        padding: 80px 8%;
+    }
+
+    .img-port {
+        width: 100%;
+        max-width: 360px;
+        margin: 0 auto;
+    }
+
+    section.portfolio .flex{
+        gap: 60px;
+    }
+
+    /*RODAPE*/
+    footer .flex{
+        flex-direction: column;
+        gap: 30px;
+    }
+    footer .line-footer{
+        text-align: center;
+    }
+
 }

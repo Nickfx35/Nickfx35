@@ -15,19 +15,25 @@ overlay.addEventListener('click', () => {
 })
 
 const form = document.getElementById('formulario')
+    if(form){
 
-form.addEventListener('submit', function(event){
+form.addEventListener('submit', function (event) {
     event.preventDefault()
 
-const telefone = '5568999944286'
+    const telefone = '5568999944286'    
+    const input = this.querySelectorAll('input, msg')
+    const mensagem = encodeURIComponent(
+        `*Solicitação de serviços*\n\n` +
+        `*Cliente:* ${this.nome.value}\n` +
+        `*E-mail:* ${this.email.value}\n` + 
+        `*Telefone:* ${this.telefone.value}\n` +
+        `*Mensagem:* ${this.msg.value}`
 
-const nome = form.nome.value
-const mensagemTexto = form.mensagem.value
+    )
+    const urlWhatsapp = `https://api.whatsapp.com/send?phone=${telefone}&text=${mensagem}`;
+    window.open(urlWhatsapp, '_blank')
+    this.request()
 
-const texto = 'Olá!Meu nome é *${nome}*.\n\n$${mensagemTexto}'
-
-const textoCodificado = encodeURIComponent(texto)
-
-const urlWhatsapp = `https://api.whatsapp.com/send?phone=${telefone}&text=${textoCodificado}`;
-window.open(urlWhatsapp, '_blank')
 })
+
+}

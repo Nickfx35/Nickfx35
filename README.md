@@ -31,21 +31,6 @@ Sou apaixonado por tecnologia e estou sempre buscando aprender novas ferramentas
 <img src="https://skillicons.dev/icons?i=html,css,js,php,mysql,cpp,python,git,github,vscode" />
 </p>
 
----
-
-<h2>📊 Estatísticas do GitHub</h2>
-
-<p align="center">
-
-<img height="170em"
-src="https://github-readme-stats.vercel.app/api?username=Nickfx35&show_icons=true&theme=tokyonight&count_private=true"/>
-
-<img height="170em"
-src="https://github-readme-stats.vercel.app/api/top-langs/?username=Nickfx35&layout=compact&theme=tokyonight"/>
-
-</p>
-
----
 
 <h2>🔥 Sequência de Contribuições</h2>
 

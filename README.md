@@ -31,21 +31,6 @@ Sou apaixonado por tecnologia e estou sempre buscando aprender novas ferramentas
 <img src="https://skillicons.dev/icons?i=html,css,js,php,mysql,cpp,python,git,github,vscode" />
 </p>
 
----
-
-<h2>📊 Estatísticas do GitHub</h2>
-
-<p align="center">
-
-<img height="170em"
-src="https://github-readme-stats.vercel.app/api?username=Nickfx35&show_icons=true&theme=tokyonight&count_private=true"/>
-
-<img height="170em"
-src="https://github-readme-stats.vercel.app/api/top-langs/?username=Nickfx35&layout=compact&theme=tokyonight"/>
-
-</p>
-
----
 
 <h2>🔥 Sequência de Contribuições</h2>
 
@@ -56,54 +41,7 @@ src="https://github-readme-stats.vercel.app/api/top-langs/?username=Nickfx35&lay
 </p>
 
 ---
-
-<h2>📜 Certificados</h2>
-
-<ul>
-
-<li>
-🏆 <strong>Administrando Banco de dados</strong> – Instituição Bradesco<br>
-🔗 <a href="https://lms.ev.org.br/mpls/web/Lms/UnifiedSearch/PageUnifiedSearch.aspx?elementID=736&filtersByContentType=WEB">Ver Certificado</a>
-</li>
-
 <br>
-
-<li>
-🏆 <strong>Crie um site simples usando: JS, HTML e CSS</strong> – Instituição Bradesco<br>
-🔗 <a href="https://lms.ev.org.br/mpls/web/Lms/UnifiedSearch/PageUnifiedSearch.aspx?elementID=706&filtersByContentType=WEB">Ver Certificado</a>
-</li>
-
-<br>
-
-<li>
-🏆 <strong>Inteligência Artificial e o Novo Contexto da Cultura Digital</strong> – Instituição Bradesco<br>
-🔗 <a href="https://lms.ev.org.br/mpls/web/Lms/UnifiedSearch/PageUnifiedSearch.aspx?elementID=691&filtersByContentType=WEB">Ver Certificado</a>
-</li>
-
-<li>
-🏆 <strong>Inteligência Artificial para Pequenas e Médias Empresas</strong> – Instituição Bradesco<br>
-🔗 <a href="https://lms.ev.org.br/mpls/web/Lms/UnifiedSearch/PageUnifiedSearch.aspx?elementID=875&filtersByContentType=WEB">Ver Certificado</a>
-</li>
-
-<li>
-🏆 <strong>Introdução a Administração</strong> – Instituição Bradesco<br>
-🔗 <a href="https://lms.ev.org.br/mpls/web/Lms/UnifiedSearch/PageUnifiedSearch.aspx?elementID=510&filtersByContentType=WEB">Ver Certificado</a>
-</li>
-
-<li>
-🏆 <strong>Introdução a Gestão de Projetos</strong> – Instituição Bradesco<br>
-🔗 <a href="https://lms.ev.org.br/mpls/web/Lms/UnifiedSearch/PageUnifiedSearch.aspx?elementID=482&filtersByContentType=WEB">Ver Certificado</a>
-</li>
-
-<li>
-🏆 <strong>Linguagem de Programação: Python- Básico</strong> – Instituição Bradesco<br>
-🔗 <a href="https://lms.ev.org.br/mpls/web/Lms/UnifiedSearch/PageUnifiedSearch.aspx?elementID=482&filtersByContentType=WEB">Ver Certificado</a>
-</li>
-
-
-</ul>
-
----
 
 <h2>🌐 Contato</h2>
 
